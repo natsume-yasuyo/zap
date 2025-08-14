@@ -1,0 +1,168 @@
+@import url(style.css);
+
+/* --- Recruitment Accordion --- */
+.p-recruitment__accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.p-recruitment__accordion-item { 
+    background-color: var(--white);
+    border-radius: 16px;
+}
+
+.p-recruitment__accordion-header { 
+    background: none; 
+    border: none; 
+    width: 100%; 
+    padding: 16px 32px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    cursor: pointer; 
+    text-align: left; 
+}
+
+.p-recruitment__accordion-header:hover h3 { 
+    color: var(--primary-blue); 
+}
+
+.p-recruitment__accordion-header h3 { 
+    font-size: 1.25rem; 
+    line-height: 1.5;
+    color: var(--dark-blue); 
+    transition: color 0.3s; 
+}
+
+.p-recruitment__accordion-tags { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 2px; 
+    margin-top: 8px; 
+}
+
+.p-recruitment__tag { 
+    font-size: 0.75rem; 
+    font-weight: 600; 
+    padding: 2px 4px; 
+    border-radius: 2px; 
+}
+
+.p-recruitment__tag--green { 
+    background-color: var(--c-green-bg); 
+    color: var(--c-green-text); 
+}
+
+.p-recruitment__tag--blue { 
+    background-color: var(--c-blue-bg); 
+    color: var(--c-blue-text); 
+}
+
+.p-recruitment__tag--red { 
+    background-color: var(--c-red-bg); 
+    color: var(--c-red-text); 
+}
+
+.p-recruitment__tag--yellow { 
+    background-color: var(--c-yellow-bg); 
+    color: var(--c-yellow-text); 
+}
+
+.p-recruitment__tag--purple { 
+    background-color: var(--c-purple-bg); 
+    color: var(--c-purple-text); 
+}
+
+.p-recruitment__tag--orange { 
+    background-color: var(--c-orange-bg); 
+    color: var(--c-orange-text); 
+}
+
+.p-recruitment__accordion-icon { 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    background-color: var(--primary-blue); 
+    position: relative; 
+    flex-shrink: 0; 
+    margin-left: 1rem; 
+    transition: transform 0.3s; 
+}
+
+.p-recruitment__accordion-icon::before, 
+.p-recruitment__accordion-icon::after { 
+    content: ''; 
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    background-color: var(--white); 
+    transition: transform 0.3s ease-out; 
+}
+
+.p-recruitment__accordion-icon::before { 
+    width: 20px; 
+    height: 3px;
+    border-radius: 2px; 
+    transform: translate(-50%, -50%); 
+}
+
+.p-recruitment__accordion-icon::after { 
+    width: 20px; 
+    height: 3px;
+    border-radius: 2px; 
+    transform: translate(-50%, -50%) rotate(90deg); 
+}
+
+.p-recruitment__accordion-header.is-active .p-recruitment__accordion-icon::after { 
+    transform: translate(-50%, -50%); 
+}
+
+.p-recruitment__accordion-header.is-active .p-recruitment__accordion-icon { 
+    background-color: var(--primary-blue); 
+    transform: rotate(180deg); 
+}
+
+.p-recruitment__accordion-panel { 
+    max-height: 0; 
+    overflow: hidden; 
+    transition: max-height 0.4s ease-out; 
+}
+
+.p-recruitment__accordion-panel-content { 
+    padding: 32px; 
+}
+
+.p-recruitment__job-details { 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.p-recruitment__job-details-row { 
+    display: flex; 
+    gap: 8px;
+}
+
+.p-recruitment__job-details-row dt { 
+    width: 200px;
+    padding: 8px;
+    font-size: 1rem;
+    font-weight: 700; 
+    line-height: 1.75;
+    border-bottom: .5px solid currentColor;
+    color: var(--dark-blue); 
+}
+
+.p-recruitment__job-details-row dd { 
+    width: 100%;
+    padding: 8px;
+    font-size: 1rem; 
+    line-height: 1.75;
+    border-bottom: .5px solid currentColor;
+    color: var(--dark-blue); 
+}
+
+.p-recruitment__job-details-row dd ul { 
+    padding-left: 1.25rem; 
+    margin: 0; 
+}
